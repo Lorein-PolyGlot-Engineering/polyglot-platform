@@ -1,0 +1,9 @@
+[submodule ".github"]
+	path = .github
+	url = https://github.com/Lorein-PolyGlot-Engineering/.github.git
+[submodule "polyglot-engine"]
+	path = polyglot-engine
+	url = https://github.com/Lorein-PolyGlot-Engineering/polyglot-engine.git
+[submodule "polyglot-core"]
+	path = polyglot-core
+	url = https://github.com/Lorein-PolyGlot-Engineering/polyglot-core.git
